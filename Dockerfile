@@ -1,4 +1,4 @@
-FROM library/postgres:18.3
+FROM library/postgres:18.4
 
 RUN apt-get update && apt-get install -y \
         locales \
